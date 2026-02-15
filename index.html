@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biology 2 · Module 1 · Slides 3–24 (dark mode · custom images)</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* === style.css (dark mode) === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+      background: darkslategray;        /* #2F4F4F */
+      padding: 2rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .presentation {
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .slide {
+      background: #1f3a3a;           /* dark slate with a hint of green */
+      border-radius: 2rem;
+      box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.7);
+      padding: 2rem 2rem 1.8rem;
+      margin-bottom: 3rem;
+      border: 1px solid #3f6868;
+      color: #e0f0f0;
+    }
+
+    .slide-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 3px solid #5f9f9f;
+      padding-bottom: 0.6rem;
+    }
+
+    .slide-number {
+      background: #2f6f6f;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.4rem;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 30px;
+      box-shadow: 0 6px 0 #1a3f3f;
+    }
+
+    .slide-title {
+      font-size: 1.9rem;
+      font-weight: 600;
+      color: #c7ffff;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .image-row {
+      margin: 1.8rem 0 1.8rem;
+      display: flex;
+      justify-content: center;
+      background: #2b5353;
+      padding: 1.5rem 0.5rem;
+      border-radius: 28px;
+    }
+
+    .image-row img {
+      max-width: 100%;
+      max-height: 220px;
+      border-radius: 24px;
+      box-shadow: 0 10px 15px -8px black;
+      object-fit: contain;
+      background: #2f4f4f;
+      border: 2px solid #5f9f9f;
+    }
+
+    .content-block {
+      background: #1f4545;
+      padding: 1.5rem 1.8rem;
+      border-radius: 28px;
+      margin: 1.5rem 0;
+      border-left: 6px solid #6fbfbf;
+    }
+
+    .content-block h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #b3ffff;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .content-block h3 i {
+      color: #8fdddd;
+      width: 1.8rem;
+    }
+
+    .content-block p {
+      margin: 0.6rem 0 0.6rem 2.2rem;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #d1f0f0;
+    }
+
+    .content-block strong {
+      color: #ffffff;
+    }
+
+    /* review box */
+    .review-box {
+      background: #1d3d3d;
+      border-radius: 28px;
+      padding: 1.8rem 2rem;
+      margin-top: 2rem;
+      border: 1px solid #4f7f7f;
+    }
+
+    .review-title {
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #b3f0f0;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .question-item {
+      background: #1e4a4a;
+      padding: 1.2rem 1.8rem;
+      border-radius: 40px;
+      margin-bottom: 1.2rem;
+      box-shadow: inset 0 1px 4px #2b5f5f;
+    }
+
+    .q-text {
+      font-weight: 600;
+      color: #caffff;
+      margin-bottom: 0.7rem;
+      font-size: 1.1rem;
+    }
+
+    .options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .option {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #1f5f5f;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      border: 1px solid #5fafaf;
+      cursor: pointer;
+      transition: 0.1s;
+    }
+
+    .option input[type="radio"] {
+      accent-color: #8fcfcf;
+      width: 1.2rem;
+      height: 1.2rem;
+      margin-right: 5px;
+    }
+
+    .option label {
+      font-size: 1rem;
+      font-weight: 500;
+      color: #eaffff;
+      cursor: pointer;
+    }
+
+    .check-btn {
+      background: #1f5f7f;
+      border: none;
+      color: white;
+      font-weight: 600;
+      font-size: 1.1rem;
+      padding: 0.8rem 2.5rem;
+      border-radius: 40px;
+      margin-top: 0.5rem;
+      cursor: pointer;
+      box-shadow: 0 6px 0 #0f3a4f;
+      transition: 0.07s;
+      border: 1px solid #5fbfbf;
+    }
+
+    .check-btn:active {
+      transform: translateY(5px);
+      box-shadow: 0 1px 0 #0f3a4f;
+    }
+
+    .feedback {
+      margin-top: 1.2rem;
+      font-weight: 500;
+      padding: 0.7rem 1.5rem;
+      border-radius: 50px;
+      background: #1f4f4f;
+      color: #cfffff;
+    }
+
+    .correct {
+      background: #1b5f3f;
+      border-left: 6px solid #6fef8f;
+    }
+
+    .wrong {
+      background: #6f3f3f;
+      border-left: 6px solid #ef6f6f;
+    }
+
+    hr {
+      border: 1px dashed #4f7f7f;
+      margin: 1rem 0;
+    }
+
+    .fa-regular, .fas, .far {
+      font-size: 1.2rem;
+    }
+
+    @media (max-width: 650px) {
+      .slide-title { font-size: 1.5rem; }
+      .options { flex-direction: column; align-items: flex-start; gap: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="presentation">
+    <!-- ========== SLIDE 3 (custom image) ========== -->
+    <section class="slide" id="slide3" data-slide="3">
+      <div class="slide-header"><span class="slide-number">3</span><h2 class="slide-title">Introduction: Two Parents? Not Always!</h2></div>
+      <div class="image-row"><img src="https://eschooltoday.com/learn/wp-content/uploads/2021/02/asexual-reproduction-multi-cellular-budding.jpg" alt="Hydra budding asexual reproduction" onerror="this.src='https://via.placeholder.com/600x240?text=Budding+Hydra'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Asexual Reproduction:</strong> A mode of reproduction that does not involve the fusion of gametes (sex cells) and requires only one parent. The offspring are genetically identical to the parent (clones).</p>
+        <p><strong>Budding:</strong> A form of asexual reproduction where a new organism develops from an outgrowth or bud on the parent organism.</p>
+        <p><strong>Vegetative Propagation:</strong> A form of asexual reproduction in plants where new individuals grow from specialized vegetative parts like stems, roots, or leaves.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>Think of it like making copies of a document. Asexual reproduction is like using a photocopier — you put one original in, and you get multiple identical copies out. There's no mixing of different sources.</p>
+        <p>Potato "eyes": Each "eye" on a potato is actually a bud with a node. When planted, it uses the stored food in the potato to grow into a whole new potato plant. It's not a seed; it's a piece of the parent.</p>
+        <p>Hydra Budding: Imagine a small bump growing on the side of your arm that eventually turns into a tiny you, and then detaches to live on its own. That's what a Hydra does!</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Potato: Farmers don't usually plant potato seeds. They cut up potatoes ensuring each piece has an "eye" and plant those. This ensures the new potatoes are exactly like the parent potato (e.g., same variety, taste, and size).</p>
+        <p>Hydra: In a pond ecosystem, a single Hydra can quickly populate an area through budding, ensuring the species thrives without needing to find a mate.</p>
+        <p>Gardening: When you see "spider plants" producing little plantlets on long stems, that's a form of budding/vegetative propagation you can observe at home.</p>
+      </div>
+      <div class="review-box" id="review3">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 3</div>
+        <div class="question-item">
+          <div class="q-text">1. What is asexual reproduction?</div>
+          <div class="options" data-q="3_1">
+            <label class="option"><input type="radio" name="q3_1" value="A"> A) Reproduction involving two parents</label>
+            <label class="option"><input type="radio" name="q3_1" value="B"> B) Reproduction without gamete fusion, requiring one parent</label>
+            <label class="option"><input type="radio" name="q3_1" value="C"> C) Reproduction that always produces seeds</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Which is an example of vegetative propagation?</div>
+          <div class="options" data-q="3_2">
+            <label class="option"><input type="radio" name="q3_2" value="A"> A) Hydra budding</label>
+            <label class="option"><input type="radio" name="q3_2" value="B"> B) Potato eyes</label>
+            <label class="option"><input type="radio" name="q3_2" value="C"> C) Starfish regeneration</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="3">check my answers</button>
+        <div class="feedback" id="fb3"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 4 (custom image) ========== -->
+    <section class="slide" id="slide4" data-slide="4">
+      <div class="slide-header"><span class="slide-number">4</span><h2 class="slide-title">Quick Review: Mitosis vs. Meiosis</h2></div>
+      <div class="image-row"><img src="https://sciencenotes.org/wp-content/uploads/2023/09/Mitosis-vs-Meiosis-1024x683.png" alt="Mitosis vs Meiosis diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Mitosis+vs+Meiosis'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Mitosis:</strong> A type of cell division that results in two daughter cells, each having the same number and kind of chromosomes as the parent nucleus. It's used for growth and repair.</p>
+        <p><strong>Meiosis:</strong> A specialized type of cell division that reduces the chromosome number by half, producing four haploid daughter cells (gametes: sperm and egg). It involves two successive divisions.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Mitosis (The Clone Maker):</strong> Imagine you have a blueprint for a single Lego brick. Mitosis is like using that blueprint to make an exact copy of that brick. You now have two identical bricks. Your body uses this to make more skin cells, etc.</p>
+        <p><strong>Meiosis (The Recipe Mixer):</strong> Imagine you have two different recipe books (one from your mom, one from your dad). Meiosis is like taking half the pages from one book and mixing them with half the pages from the other to create a brand new, unique recipe book for a child. This is why siblings (except identical twins) look different.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Mitosis:</strong> When you get a paper cut, the skin cells around the cut undergo rapid mitosis to produce new, identical skin cells to heal the wound.</p>
+        <p><strong>Meiosis:</strong> This is the process that creates sperm cells in males and egg cells in females. Without meiosis, the chromosome number would double with every generation. It's the foundation of sexual reproduction and genetic diversity.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 4</div>
+        <div class="question-item">
+          <div class="q-text">1. Which division results in two identical diploid daughter cells?</div>
+          <div class="options" data-q="4_1">
+            <label class="option"><input type="radio" name="q4_1" value="A"> A) Meiosis</label>
+            <label class="option"><input type="radio" name="q4_1" value="B"> B) Mitosis</label>
+            <label class="option"><input type="radio" name="q4_1" value="C"> C) Both</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Meiosis produces:</div>
+          <div class="options" data-q="4_2">
+            <label class="option"><input type="radio" name="q4_2" value="A"> A) Four haploid cells</label>
+            <label class="option"><input type="radio" name="q4_2" value="B"> B) Two diploid cells</label>
+            <label class="option"><input type="radio" name="q4_2" value="C"> C) Identical clones</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="4">check my answers</button>
+        <div class="feedback" id="fb4"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 5 (custom image) ========== -->
+    <section class="slide" id="slide5" data-slide="5">
+      <div class="slide-header"><span class="slide-number">5</span><h2 class="slide-title">Plant Reproduction: Asexual (Vegetative Propagation)</h2></div>
+      <div class="image-row"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20230711111133/Types-of-Natural-Vegetative-Propagation.png" alt="Types of vegetative propagation" onerror="this.src='https://via.placeholder.com/600x240?text=Vegetative+Propagation'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Vegetative Propagation:</strong> A form of asexual reproduction in plants where a new plant grows from a fragment or specialized structure of the parent plant (like a stem, root, or leaf), not from a seed.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>Think of it as "plant cloning." Instead of planting a seed (which requires two parents), you take a piece of the parent plant, and it grows into a whole new plant that is genetically identical.</p>
+        <p><strong>Rhizomes (Ginger):</strong> Imagine an underground stem that grows horizontally, like a subterranean runner. It has nodes, and from these nodes, new shoots and roots can pop up. If you cut a piece of this "runner" and plant it, you get a new ginger plant.</p>
+        <p><strong>Tubers (Potato):</strong> These are swollen underground stems that store food. The "eyes" are the nodes. When you plant a piece of potato with an eye, that eye sprouts using the stored food.</p>
+        <p><strong>Bulbs (Onion):</strong> Think of a bulb as a modified underground stem with thick, fleshy leaves (the layers of the onion) that store food. It has a base plate (stem) from which roots and new shoots grow.</p>
+        <p><strong>Runners/Stolons (Strawberry):</strong> These are above-ground horizontal stems that grow out from the main plant. At certain points (nodes), they touch the soil, grow roots, and become a new, independent plant.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Agriculture:</strong> Farmers use this to ensure crop uniformity. For example, all bananas you buy are essentially clones of each other from vegetative propagation, ensuring consistent taste and quality.</p>
+        <p><strong>Lawn Grasses:</strong> Many grasses spread via runners (stolons or rhizomes), allowing a lawn to fill in naturally without needing to be reseeded.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 5</div>
+        <div class="question-item">
+          <div class="q-text">1. What is vegetative propagation?</div>
+          <div class="options" data-q="5_1">
+            <label class="option"><input type="radio" name="q5_1" value="A"> A) Reproduction using flowers</label>
+            <label class="option"><input type="radio" name="q5_1" value="B"> B) Growing new plants from vegetative parts like stems or roots</label>
+            <label class="option"><input type="radio" name="q5_1" value="C"> C) Reproduction through seeds</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Which plant uses rhizomes for propagation?</div>
+          <div class="options" data-q="5_2">
+            <label class="option"><input type="radio" name="q5_2" value="A"> A) Potato</label>
+            <label class="option"><input type="radio" name="q5_2" value="B"> B) Ginger</label>
+            <label class="option"><input type="radio" name="q5_2" value="C"> C) Onion</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="5">check my answers</button>
+        <div class="feedback" id="fb5"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 6 (custom image) ========== -->
+    <section class="slide" id="slide6" data-slide="6">
+      <div class="slide-header"><span class="slide-number">6</span><h2 class="slide-title">Plant Reproduction: Asexual (Artificial Propagation & Apomixis)</h2></div>
+      <div class="image-row"><img src="https://plantae.org/wp-content/uploads/2018/12/apomixis.jpg" alt="Apomixis diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Apomixis'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Artificial Vegetative Propagation:</strong> Techniques performed by humans to create new plants from vegetative parts.</p>
+        <p><strong>Apomixis:</strong> Asexual reproduction in plants that mimics sexual reproduction because it produces seeds, but these seeds are formed without fertilization or meiosis. The embryo is genetically identical to the mother plant.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Artificial Propagation:</strong> This is like humans helping plants to clone themselves.<br> <strong>Cutting:</strong> Taking a piece of a stem or leaf, putting it in water or soil, and waiting for it to grow roots.<br> <strong>Grafting:</strong> Taking a stem (scion) from one plant and attaching it to the roots (rootstock) of another. It's like plant surgery!</p>
+        <p><strong>Apomixis:</strong> Imagine a dandelion. It makes a fluffy seed head, but those seeds are actually clones. The flower never got pollinated; it just made seeds that are exact copies of itself. It's a clever trick — using seeds (which usually need sex) for cloning.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Cutting:</strong> Have you ever taken a stem from a basil plant, put it in a glass of water, and watched it grow roots? That's artificial vegetative propagation by cutting!</p>
+        <p><strong>Grafting:</strong> Most commercial fruit trees (like apples and oranges) are grafted. This allows farmers to combine the strong roots of one tree variety with the delicious fruit-producing qualities of another.</p>
+        <p><strong>Apomixis:</strong> Some types of Kentucky bluegrass and dandelions use apomixis. This allows them to spread rapidly across a lawn without needing pollinators.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 6</div>
+        <div class="question-item">
+          <div class="q-text">1. Apomixis produces seeds without:</div>
+          <div class="options" data-q="6_1">
+            <label class="option"><input type="radio" name="q6_1" value="A"> A) fertilization and meiosis</label>
+            <label class="option"><input type="radio" name="q6_1" value="B"> B) a parent plant</label>
+            <label class="option"><input type="radio" name="q6_1" value="C"> C) water</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Which technique attaches a scion to a rootstock?</div>
+          <div class="options" data-q="6_2">
+            <label class="option"><input type="radio" name="q6_2" value="A"> A) Cutting</label>
+            <label class="option"><input type="radio" name="q6_2" value="B"> B) Grafting</label>
+            <label class="option"><input type="radio" name="q6_2" value="C"> C) Layering</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="6">check my answers</button>
+        <div class="feedback" id="fb6"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 7 (custom image) ========== -->
+    <section class="slide" id="slide7" data-slide="7">
+      <div class="slide-header"><span class="slide-number">7</span><h2 class="slide-title">Plant Reproduction: Sexual (Gymnosperms)</h2></div>
+      <div class="image-row"><img src="https://sciencenotes.org/wp-content/uploads/2024/10/Gymnosperms-Definition-and-Examples.png" alt="Gymnosperms examples" onerror="this.src='https://via.placeholder.com/600x240?text=Gymnosperms'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Gymnosperms:</strong> A group of seed-producing plants that do not form flowers or fruits. Their seeds are "naked," meaning they are not enclosed in an ovary and are often found on the surfaces of cones.</p>
+        <p><strong>Cones:</strong> The reproductive structures of gymnosperms. They are typically woody and contain either male pollen cones or female seed cones.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>Think of gymnosperms as the "cone-bearers." Instead of having a flower that turns into a fruit, they have cones. The male cone is small and produces lots of tiny pollen grains (like a fine yellow dust). The female cone is larger and contains ovules (which will become seeds) at the base of its scales. When the wind blows, it carries the pollen from the male cone to the female cone. After fertilization, the scales of the female cone open to release the "naked" seeds. It's like a pinecone you find on the ground — those little winged things inside are the naked seeds!</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Pine Trees:</strong> The most common example. In spring, you might see yellow dust (pollen) covering cars near pine trees. The familiar woody pinecones are the mature female cones.</p>
+        <p><strong>Christmas Trees:</strong> Many trees used as Christmas trees, like firs, spruces, and pines, are gymnosperms.</p>
+        <p><strong>Ginkgo biloba:</strong> Although it doesn't look like a pine, the Ginkgo tree is also a gymnosperm (though its seeds are borne differently).</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 7</div>
+        <div class="question-item">
+          <div class="q-text">1. Gymnosperm seeds are described as:</div>
+          <div class="options" data-q="7_1">
+            <label class="option"><input type="radio" name="q7_1" value="A"> A) enclosed in a fruit</label>
+            <label class="option"><input type="radio" name="q7_1" value="B"> B) naked, on cones</label>
+            <label class="option"><input type="radio" name="q7_1" value="C"> C) inside flowers</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Which is a gymnosperm?</div>
+          <div class="options" data-q="7_2">
+            <label class="option"><input type="radio" name="q7_2" value="A"> A) Mango tree</label>
+            <label class="option"><input type="radio" name="q7_2" value="B"> B) Pine tree</label>
+            <label class="option"><input type="radio" name="q7_2" value="C"> C) Rose bush</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="7">check my answers</button>
+        <div class="feedback" id="fb7"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 8 (custom image) ========== -->
+    <section class="slide" id="slide8" data-slide="8">
+      <div class="slide-header"><span class="slide-number">8</span><h2 class="slide-title">Plant Reproduction: Sexual (Angiosperms)</h2></div>
+      <div class="image-row"><img src="https://sciencenotes.org/wp-content/uploads/2025/02/Angiosperms-or-Flowering-Plants.png" alt="Angiosperms flower parts" onerror="this.src='https://via.placeholder.com/600x240?text=Angiosperms'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Angiosperms:</strong> Also known as flowering plants, they are the most diverse group of land plants. They produce flowers for reproduction and enclose their seeds within a fruit.</p>
+        <p><strong>Pistil:</strong> The female reproductive part of a flower, typically consisting of the stigma (sticky tip), style (stalk), and ovary (base containing ovules).</p>
+        <p><strong>Stamen:</strong> The male reproductive part of a flower, consisting of the anther (produces pollen) and the filament (stalk that holds the anther).</p>
+        <p><strong>Pollination:</strong> The transfer of pollen grains from the anther to the stigma.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>Angiosperms are the "flower-and-fruit" plants. They use bright, colorful flowers as advertising billboards to attract pollinators. Imagine a flower as a hotel for bees. The stamen is the male "wing" with yellow pollen (the "takeout food" for the bee). The pistil is the female "room" with a sticky balcony (stigma) and a room (ovary) containing the ovules (the "future babies").</p>
+        <p><strong>Pollination:</strong> A bee comes for the nectar, brushes against the anther, gets covered in pollen, and then flies to another flower. Some pollen rubs off on the sticky stigma. That's pollination — the successful delivery of pollen.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Food Crops:</strong> Most of the food we eat comes from angiosperms: rice, wheat, corn, beans, tomatoes, apples, and mangoes.</p>
+        <p><strong>Gardens:</strong> Almost all ornamental garden plants are angiosperms (roses, orchids, sunflowers).</p>
+        <p><strong>Honey Production:</strong> Bees collect nectar from angiosperm flowers to make honey, and in the process, they pollinate the plants.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 8</div>
+        <div class="question-item">
+          <div class="q-text">1. The female part of a flower is the:</div>
+          <div class="options" data-q="8_1">
+            <label class="option"><input type="radio" name="q8_1" value="A"> A) Stamen</label>
+            <label class="option"><input type="radio" name="q8_1" value="B"> B) Pistil</label>
+            <label class="option"><input type="radio" name="q8_1" value="C"> C) Anther</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Pollination is the transfer of pollen to the:</div>
+          <div class="options" data-q="8_2">
+            <label class="option"><input type="radio" name="q8_2" value="A"> A) Ovary</label>
+            <label class="option"><input type="radio" name="q8_2" value="B"> B) Stigma</label>
+            <label class="option"><input type="radio" name="q8_2" value="C"> C) Filament</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="8">check my answers</button>
+        <div class="feedback" id="fb8"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 9 (custom image) ========== -->
+    <section class="slide" id="slide9" data-slide="9">
+      <div class="slide-header"><span class="slide-number">9</span><h2 class="slide-title">Double Fertilization in Angiosperms</h2></div>
+      <div class="image-row"><img src="https://s3-us-west-2.amazonaws.com/courses-images/wp-content/uploads/sites/1223/2017/01/31233519/Figure_32_02_07-1024x523.jpg" alt="Double fertilization diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Double+Fertilization'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Double Fertilization:</strong> A unique process in angiosperms where one sperm cell fertilizes the egg cell to form the zygote (2n), and the other sperm cell fuses with two polar nuclei to form the triploid (3n) endosperm.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>This is like a "two-for-one" deal after pollination. Once a pollen grain lands on the stigma, it grows a tube down the style to the ovary. This tube carries two sperm cells. When the tube reaches the ovule:<br> <strong>Fertilization Event #1:</strong> One sperm meets the egg cell. They fuse to become the zygote. This is the future baby plant (embryo).<br> <strong>Fertilization Event #2:</strong> The other sperm meets two other cells called polar nuclei. They all fuse to become the endosperm. This is the future food supply (like the white of a coconut or the starchy part of a corn kernel).<br> So, the plant ensures that every time it makes a seed, it also makes a packed lunch (endosperm) for the baby!</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Coconut:</strong> The liquid "water" inside a young coconut is the free-nuclear endosperm. As it matures, it becomes the solid white "meat" — all to feed the embryo.</p>
+        <p><strong>Corn Kernel:</strong> When you pop popcorn, the white fluffy part is the endosperm exploding!</p>
+        <p><strong>Rice and Wheat:</strong> The part we eat (the grain) is primarily the endosperm, which is why it's a good source of energy.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 9</div>
+        <div class="question-item">
+          <div class="q-text">1. Double fertilization produces a zygote and:</div>
+          <div class="options" data-q="9_1">
+            <label class="option"><input type="radio" name="q9_1" value="A"> A) endosperm</label>
+            <label class="option"><input type="radio" name="q9_1" value="B"> B) fruit</label>
+            <label class="option"><input type="radio" name="q9_1" value="C"> C) seed coat</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. The endosperm is (typically) what ploidy?</div>
+          <div class="options" data-q="9_2">
+            <label class="option"><input type="radio" name="q9_2" value="A"> A) haploid (n)</label>
+            <label class="option"><input type="radio" name="q9_2" value="B"> B) triploid (3n)</label>
+            <label class="option"><input type="radio" name="q9_2" value="C"> C) diploid (2n)</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="9">check my answers</button>
+        <div class="feedback" id="fb9"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 10 (custom image) ========== -->
+    <section class="slide" id="slide10" data-slide="10">
+      <div class="slide-header"><span class="slide-number">10</span><h2 class="slide-title">Plant Development: Alternation of Generations</h2></div>
+      <div class="image-row"><img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Alternation_of_generations_simpler.svg" alt="Alternation of generations diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Alternation+of+Generations'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Alternation of Generations:</strong> A life cycle in which plants (and some algae) alternate between two multicellular stages: a haploid (n) gametophyte generation and a diploid (2n) sporophyte generation. They give rise to each other.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>Imagine a plant living two different lives, like having two jobs.<br> <strong>Job 1 (Gametophyte - n):</strong> The plant's main goal is to produce sex cells (gametes: sperm and egg) through mitosis. When the sperm and egg meet, they create a new, different plant.<br> <strong>Job 2 (Sporophyte - 2n):</strong> This new plant's main goal is to produce spores through meiosis. The spores are released, and each spore can grow into a new gametophyte plant, and the cycle starts again.</p>
+        <p><strong>The Moss Analogy:</strong> Think of a moss plant. The lush, green, carpet-like part you see is the gametophyte. If you look closely, you might see tiny stalks with capsules growing out of it. Those stalks are the sporophyte, which depends on the gametophyte. The sporophyte releases spores that grow into new green carpets (gametophytes).</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Ferns:</strong> The large, beautiful fern plant we typically see is the sporophyte. On the underside of its leaves, you'll find little brown dots (sori) that release spores. If those spores land in a good spot, they grow into a tiny, heart-shaped, independent plant called a prothallus — that's the gametophyte. It's so small most people don't even notice it!</p>
+        <p><strong>Understanding Evolution:</strong> This concept helps us understand how plants evolved from green algae to dominate the land. In more primitive plants (like mosses), the gametophyte is dominant. In more advanced plants (like ferns and flowering plants), the sporophyte is dominant, and the gametophyte is tiny and protected.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 10</div>
+        <div class="question-item">
+          <div class="q-text">1. In mosses, the green carpet is the:</div>
+          <div class="options" data-q="10_1">
+            <label class="option"><input type="radio" name="q10_1" value="A"> A) sporophyte</label>
+            <label class="option"><input type="radio" name="q10_1" value="B"> B) gametophyte</label>
+            <label class="option"><input type="radio" name="q10_1" value="C"> C) spore</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Which generation produces spores via meiosis?</div>
+          <div class="options" data-q="10_2">
+            <label class="option"><input type="radio" name="q10_2" value="A"> A) gametophyte</label>
+            <label class="option"><input type="radio" name="q10_2" value="B"> B) sporophyte</label>
+            <label class="option"><input type="radio" name="q10_2" value="C"> C) both</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="10">check my answers</button>
+        <div class="feedback" id="fb10"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 11 (custom image) ========== -->
+    <section class="slide" id="slide11" data-slide="11">
+      <div class="slide-header"><span class="slide-number">11</span><h2 class="slide-title">Animal Reproduction: Asexual Modes</h2></div>
+      <div class="image-row"><img src="https://library.88guru.com/wp-content/uploads/2023/01/Shutterstock_2137493689-1024x638.webp" alt="Asexual reproduction animals" onerror="this.src='https://via.placeholder.com/600x240?text=Asexual+Animal+Reproduction'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Budding:</strong> A form of asexual reproduction where a new individual arises as an outgrowth (bud) from the parent, eventually detaching to live independently.</p>
+        <p><strong>Binary Fission:</strong> A form of asexual reproduction where the parent organism divides into two approximately equal-sized daughter organisms.</p>
+        <p><strong>Fragmentation:</strong> A form of asexual reproduction where the parent organism breaks into fragments, and each fragment can grow into a new individual.</p>
+        <p><strong>Regeneration:</strong> The process of regrowing lost body parts. In fragmentation, it's the mechanism that allows each piece to become a complete organism.</p>
+        <p><strong>Parthenogenesis:</strong> A form of asexual reproduction where an unfertilized egg develops into a new individual.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Budding (Hydra):</strong> Imagine a small bump growing on your arm that slowly develops its own arm, head, and tentacles. After some time, it pinches off and swims away as a completely new, smaller version of you.</p>
+        <p><strong>Binary Fission (Planaria):</strong> Think of a worm stretching itself out until it pinches in the middle and splits into two separate, but complete, worms.</p>
+        <p><strong>Fragmentation + Regeneration (Starfish):</strong> Imagine a starfish getting its arm bitten off. If that arm has a piece of the central disc, it can regrow all its other arms to become a brand new starfish.</p>
+        <p><strong>Parthenogenesis (Honeybee Drones):</strong> The queen honeybee can lay an unfertilized egg that develops into a male bee (drone).</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Budding:</strong> Corals reproduce by budding to form large colonies (coral reefs).</p>
+        <p><strong>Fragmentation:</strong> Some aquarium owners accidentally create new starfish when an arm with a central piece breaks off.</p>
+        <p><strong>Parthenogenesis:</strong> New Mexico whiptail lizards are all females and reproduce exclusively through parthenogenesis.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 11</div>
+        <div class="question-item">
+          <div class="q-text">1. Which mode produces offspring from an unfertilized egg?</div>
+          <div class="options" data-q="11_1">
+            <label class="option"><input type="radio" name="q11_1" value="A"> A) Budding</label>
+            <label class="option"><input type="radio" name="q11_1" value="B"> B) Fragmentation</label>
+            <label class="option"><input type="radio" name="q11_1" value="C"> C) Parthenogenesis</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Hydra reproduces by:</div>
+          <div class="options" data-q="11_2">
+            <label class="option"><input type="radio" name="q11_2" value="A"> A) binary fission</label>
+            <label class="option"><input type="radio" name="q11_2" value="B"> B) budding</label>
+            <label class="option"><input type="radio" name="q11_2" value="C"> C) parthenogenesis</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="11">check my answers</button>
+        <div class="feedback" id="fb11"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 12 (custom image) ========== -->
+    <section class="slide" id="slide12" data-slide="12">
+      <div class="slide-header"><span class="slide-number">12</span><h2 class="slide-title">Animal Reproduction: Sexual Strategies (Hermaphroditism & Sex Reversal)</h2></div>
+      <div class="image-row"><img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-021-02063-y/MediaObjects/41598_2021_2063_Fig1_HTML.png?as=webp" alt="Hermaphroditism diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Hermaphroditism'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Hermaphroditism:</strong> A condition in which an individual organism possesses both male and female reproductive organs (gonads) during its lifetime.</p>
+        <p><strong>Sex Reversal (Sequential Hermaphroditism):</strong> A phenomenon where an individual changes its sex during its lifetime, often in response to social or environmental cues.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Hermaphroditism (The "Two-in-One"):</strong> Useful if you're slow, sessile, or live solitary. Tapeworms can self-fertilize; sea slugs trade sperm.</p>
+        <p><strong>Sex Reversal (The "Team Player"):</strong> In some fish (clownfish), if the sole male dies, the largest female becomes male.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Hermaphroditism:</strong> Earthworms exchange sperm during mating, both produce eggs.</p>
+        <p><strong>Sex Reversal:</strong> Clownfish live in groups with one female and one breeding male; if the female dies, the male changes sex to female and a non-breeder becomes male.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 12</div>
+        <div class="question-item">
+          <div class="q-text">1. An animal with both male and female organs is:</div>
+          <div class="options" data-q="12_1">
+            <label class="option"><input type="radio" name="q12_1" value="A"> A) hermaphrodite</label>
+            <label class="option"><input type="radio" name="q12_1" value="B"> B) sex reversal</label>
+            <label class="option"><input type="radio" name="q12_1" value="C"> C) dioecious</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Clownfish exhibit:</div>
+          <div class="options" data-q="12_2">
+            <label class="option"><input type="radio" name="q12_2" value="A"> A) simultaneous hermaphroditism</label>
+            <label class="option"><input type="radio" name="q12_2" value="B"> B) sex reversal</label>
+            <label class="option"><input type="radio" name="q12_2" value="C"> C) parthenogenesis</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="12">check my answers</button>
+        <div class="feedback" id="fb12"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 13 (custom image) ========== -->
+    <section class="slide" id="slide13" data-slide="13">
+      <div class="slide-header"><span class="slide-number">13</span><h2 class="slide-title">Hormonal Regulation (Human Female)</h2></div>
+      <div class="image-row"><img src="https://www.open.edu/openlearncreate/pluginfile.php/4413/mod_oucontent/oucontent/12/none/none/fig4.small.jpg" alt="Female hormonal cycle" onerror="this.src='https://via.placeholder.com/600x240?text=Female+Hormones'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Hormonal Regulation:</strong> The control of physiological processes (like the reproductive cycle) by chemical messengers called hormones, which are secreted by glands.</p>
+        <p><strong>Ovarian Cycle:</strong> The monthly series of events associated with the maturation of an egg in the ovary.</p>
+        <p><strong>Follicular Phase:</strong> The phase where follicles in the ovary grow and mature under the influence of FSH and LH.</p>
+        <p><strong>Luteal Phase:</strong> The phase after ovulation where the ruptured follicle transforms into the corpus luteum, which secretes hormones to prepare the uterus for pregnancy.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>Imagine a factory assembly line on a 28-day schedule. <strong>GnRH (The Foreman):</strong> Hypothalamus releases GnRH. <strong>FSH & LH (The Managers):</strong> Pituitary sends FSH and LH to ovary. <strong>Follicular Phase:</strong> Building the product (follicle matures). <strong>Ovulation:</strong> Launching the product (egg released). <strong>Luteal Phase:</strong> Preparing the shipping dock (corpus luteum, uterus lining).</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Tracking cycle phases helps in planning pregnancy (timing intercourse) or natural contraception.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 13</div>
+        <div class="question-item">
+          <div class="q-text">1. Which hormone from the hypothalamus starts the cycle?</div>
+          <div class="options" data-q="13_1">
+            <label class="option"><input type="radio" name="q13_1" value="A"> A) FSH</label>
+            <label class="option"><input type="radio" name="q13_1" value="B"> B) LH</label>
+            <label class="option"><input type="radio" name="q13_1" value="C"> C) GnRH</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. The release of the egg is called:</div>
+          <div class="options" data-q="13_2">
+            <label class="option"><input type="radio" name="q13_2" value="A"> A) ovulation</label>
+            <label class="option"><input type="radio" name="q13_2" value="B"> B) menstruation</label>
+            <label class="option"><input type="radio" name="q13_2" value="C"> C) luteal phase</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="13">check my answers</button>
+        <div class="feedback" id="fb13"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 14 (custom image) ========== -->
+    <section class="slide" id="slide14" data-slide="14">
+      <div class="slide-header"><span class="slide-number">14</span><h2 class="slide-title">Hormonal Regulation (Human Male)</h2></div>
+      <div class="image-row"><img src="https://iastate.pressbooks.pub/app/uploads/sites/43/2023/02/Slide1-e1701380214733.png" alt="Male hormonal regulation" onerror="this.src='https://via.placeholder.com/600x240?text=Male+Hormones'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Hormonal Regulation:</strong> The control of reproductive function (like sperm production) by hormones.</p>
+        <p><strong>Testosterone:</strong> The primary male sex hormone, responsible for sperm production and the development of male secondary sexual characteristics.</p>
+        <p><strong>Negative Feedback:</strong> A regulatory mechanism in which a change in a condition triggers a response that counteracts that change, maintaining stability (homeostasis).</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>Think of it like a thermostat controlling the temperature in a room, but here it's controlling sperm and testosterone levels.</p>
+        <p><strong>GnRH (The Thermostat Sensor):</strong> The hypothalamus senses if levels are low and sends a signal (GnRH) to turn on the system.</p>
+        <p><strong>FSH & LH (The Heating/Cooling Unit):</strong> The pituitary gland receives the signal and activates two "fans": FSH and LH.</p>
+        <p><strong>LH (The "Fuel" Line):</strong> LH travels to the testes and tells special cells to produce testosterone. Testosterone is the main "heat" – it drives sperm production and builds male characteristics.</p>
+        <p><strong>FSH (The "Production" Line):</strong> FSH travels to the testes and tells the sperm-producing cells to get to work making sperm.</p>
+        <p><strong>Negative Feedback (The Thermostat in Action):</strong> When testosterone levels are high, the hypothalamus and pituitary reduce GnRH, LH, and FSH. Also, inhibin from sperm-producing cells specifically inhibits FSH.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>This system explains why anabolic steroid abuse is dangerous: external testosterone tricks the body into stopping natural production, leading to infertility and shrunken testicles.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 14</div>
+        <div class="question-item">
+          <div class="q-text">1. Which hormone directly stimulates testosterone production in the testes?</div>
+          <div class="options" data-q="14_1">
+            <label class="option"><input type="radio" name="q14_1" value="A"> A) FSH</label>
+            <label class="option"><input type="radio" name="q14_1" value="B"> B) LH</label>
+            <label class="option"><input type="radio" name="q14_1" value="C"> C) GnRH</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. What is the role of inhibin in the male hormonal cycle?</div>
+          <div class="options" data-q="14_2">
+            <label class="option"><input type="radio" name="q14_2" value="A"> A) It stimulates sperm production.</label>
+            <label class="option"><input type="radio" name="q14_2" value="B"> B) It inhibits FSH secretion from the pituitary.</label>
+            <label class="option"><input type="radio" name="q14_2" value="C"> C) It increases testosterone production.</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="14">check my answers</button>
+        <div class="feedback" id="fb14"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 15 (no custom image, keep unsplash) ========== -->
+    <section class="slide" id="slide15" data-slide="15">
+      <div class="slide-header"><span class="slide-number">15</span><h2 class="slide-title">Accessory Glands in Male Reproduction</h2></div>
+      <div class="image-row"><img src="https://source.unsplash.com/featured/600x240?prostate,seminal" alt="male accessory glands" onerror="this.src='https://via.placeholder.com/600x240?text=Accessory+Glands'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Accessory Glands:</strong> Glands in the male reproductive system that produce fluids that mix with sperm to form semen. These fluids provide nutrients, protection, and a medium for sperm transport.</p>
+        <p><strong>Semen:</strong> The fluid ejaculated from the male reproductive tract, consisting of sperm mixed with secretions from the seminal vesicles, prostate gland, and bulbourethral glands.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>Imagine the sperm are like tiny marathon runners. They need a support team to help them survive the long, dangerous journey to the egg. The accessory glands are that support team.</p>
+        <p><strong>Seminal Vesicles (The "Energy Drink" Station):</strong> Produce a fructose-rich fluid that gives sperm energy to swim.</p>
+        <p><strong>Prostate Gland (The "Bodyguard"):</strong> Secretes an alkaline fluid that neutralizes the acidity of the female reproductive tract.</p>
+        <p><strong>Bulbourethral Glands / Cowper's Gland (The "Lubrication" Crew):</strong> Secrete a clear, slippery fluid to lubricate the urethra and clear residual urine.</p>
+        <p><strong>Semen (The "Race Kit"):</strong> All these fluids mix with sperm to create semen – a safe, energized, and protected journey.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Understanding these glands helps explain medical conditions: an enlarged prostate can squeeze the urethra, making urination difficult.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 15</div>
+        <div class="question-item">
+          <div class="q-text">1. Which accessory gland produces a fructose-rich fluid that provides energy for sperm?</div>
+          <div class="options" data-q="15_1">
+            <label class="option"><input type="radio" name="q15_1" value="A"> A) Prostate gland</label>
+            <label class="option"><input type="radio" name="q15_1" value="B"> B) Seminal vesicles</label>
+            <label class="option"><input type="radio" name="q15_1" value="C"> C) Bulbourethral gland</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. What is the main function of the prostate gland's secretion?</div>
+          <div class="options" data-q="15_2">
+            <label class="option"><input type="radio" name="q15_2" value="A"> A) To provide sperm with energy</label>
+            <label class="option"><input type="radio" name="q15_2" value="B"> B) To neutralize the acidity of the female reproductive tract</label>
+            <label class="option"><input type="radio" name="q15_2" value="C"> C) To lubricate the urethra</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="15">check my answers</button>
+        <div class="feedback" id="fb15"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 16 (custom image) ========== -->
+    <section class="slide" id="slide16" data-slide="16">
+      <div class="slide-header"><span class="slide-number">16</span><h2 class="slide-title">Fertilization: External vs. Internal</h2></div>
+      <div class="image-row"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTe4nIembZsTVUWhP5b0gkf7d7LBQOKMqtoCZhSOpGQn5eYYshOfKi8zTXmDAYuY8_HJ0I47Bgq6MIZv9zCRyeQI-0XAXEvnrvfC3gof6qoDOsHqnOcs_5x3fOAhbncPfcapfqAbmtYls/s640/External+Fertilization+vs+Internal+Fertilization.png" alt="External vs internal fertilization" onerror="this.src='https://via.placeholder.com/600x240?text=Fertilization'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>External Fertilization:</strong> A mode of fertilization where the fusion of sperm and egg occurs outside the body of the female, typically in an aquatic environment.</p>
+        <p><strong>Internal Fertilization:</strong> A mode of fertilization where the fusion of sperm and egg occurs inside the body of the female.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p>This is the difference between a "blind date in a crowded stadium" and a "private, arranged meeting."</p>
+        <p><strong>External Fertilization (The Stadium Date):</strong> Female fish releases thousands of eggs, male releases sperm; fertilization happens by chance. It's a numbers game.</p>
+        <p><strong>Internal Fertilization (The Private Meeting):</strong> Male deposits sperm directly inside female's body, greatly increasing chances of successful fertilization.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>External Fertilization:</strong> Salmon spawning – female lays eggs, male releases sperm over them.</p>
+        <p><strong>Internal Fertilization:</strong> Most land animals (mammals, reptiles, birds) use internal fertilization, crucial for life on land to protect gametes from drying out.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 16</div>
+        <div class="question-item">
+          <div class="q-text">1. Which mode of fertilization is most common in aquatic animals?</div>
+          <div class="options" data-q="16_1">
+            <label class="option"><input type="radio" name="q16_1" value="A"> A) Internal fertilization</label>
+            <label class="option"><input type="radio" name="q16_1" value="B"> B) External fertilization</label>
+            <label class="option"><input type="radio" name="q16_1" value="C"> C) Both are equally common</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Why is internal fertilization advantageous on land?</div>
+          <div class="options" data-q="16_2">
+            <label class="option"><input type="radio" name="q16_2" value="A"> A) It produces more offspring.</label>
+            <label class="option"><input type="radio" name="q16_2" value="B"> B) It protects gametes from desiccation.</label>
+            <label class="option"><input type="radio" name="q16_2" value="C"> C) It requires less energy.</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="16">check my answers</button>
+        <div class="feedback" id="fb16"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 17 (custom image) ========== -->
+    <section class="slide" id="slide17" data-slide="17">
+      <div class="slide-header"><span class="slide-number">17</span><h2 class="slide-title">Modes of Development in Animals</h2></div>
+      <div class="image-row"><img src="https://cdn.educba.com/academy/wp-content/uploads/2021/09/Methods-of-Development.jpg" alt="Methods of development (software diagram)" onerror="this.src='https://via.placeholder.com/600x240?text=Oviparity+Ovoviviparity+Viviparity'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Oviparity:</strong> Females lay eggs; embryo develops outside mother's body, nourished by yolk.</p>
+        <p><strong>Ovoviviparity:</strong> Embryos develop inside eggs retained within mother's body, but receive no direct nourishment; hatch inside or just after release.</p>
+        <p><strong>Viviparity:</strong> Embryo develops inside mother and receives direct nourishment (e.g., via placenta), leading to live birth.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Oviparity (The "Lay and Leave" Strategy):</strong> Mother builds a nest (egg) with packed lunch (yolk). Examples: chickens, turtles.</p>
+        <p><strong>Ovoviviparity (The "Hatch Inside" Strategy):</strong> Eggs kept inside for protection, babies still live off yolk. Example: some sharks, garter snakes.</p>
+        <p><strong>Viviparity (The "Room and Board" Strategy):</strong> Baby grows inside, mother provides direct food and oxygen. Example: humans, dogs, whales.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p><strong>Oviparity:</strong> Grocery store chicken eggs.</p>
+        <p><strong>Ovoviviparity:</strong> Bamboo shark eggs hatch inside.</p>
+        <p><strong>Viviparity:</strong> All placental mammals.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 17</div>
+        <div class="question-item">
+          <div class="q-text">1. In which mode of development does the embryo receive direct nourishment from the mother via a placenta?</div>
+          <div class="options" data-q="17_1">
+            <label class="option"><input type="radio" name="q17_1" value="A"> A) Oviparity</label>
+            <label class="option"><input type="radio" name="q17_1" value="B"> B) Ovoviviparity</label>
+            <label class="option"><input type="radio" name="q17_1" value="C"> C) Viviparity</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Which mode is characterized by eggs that hatch inside the mother's body, but embryos rely on yolk?</div>
+          <div class="options" data-q="17_2">
+            <label class="option"><input type="radio" name="q17_2" value="A"> A) Oviparity</label>
+            <label class="option"><input type="radio" name="q17_2" value="B"> B) Ovoviviparity</label>
+            <label class="option"><input type="radio" name="q17_2" value="C"> C) Viviparity</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="17">check my answers</button>
+        <div class="feedback" id="fb17"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 18 (custom image) ========== -->
+    <section class="slide" id="slide18" data-slide="18">
+      <div class="slide-header"><span class="slide-number">18</span><h2 class="slide-title">Animal Development: Early Embryonic Stages</h2></div>
+      <div class="image-row"><img src="https://kidskonnect.com/wp-content/uploads/2023/06/Ovoviviparous-Worksheets.jpg" alt="Ovoviviparous worksheet diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Cleavage+Blastula+Gastrula'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Cleavage:</strong> Rapid series of mitotic cell divisions of the zygote without growth, resulting in smaller cells (blastomeres).</p>
+        <p><strong>Blastula:</strong> A hollow ball of cells surrounding a fluid-filled cavity (blastocoel); establishes body axes.</p>
+        <p><strong>Gastrulation:</strong> Cell movements that rearrange blastula into a three-layered embryo (gastrula), forming primary germ layers.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Cleavage (Cutting the Clay):</strong> One cell becomes 2,4,8,16 smaller cells – no growth, just more cells.</p>
+        <p><strong>Blastula (Forming a Hollow Sphere):</strong> Cells arrange into a hollow ball like a basketball.</p>
+        <p><strong>Gastrulation (The Great Fold-In):</strong> Cells fold and migrate, creating a multi-layered embryo with primitive gut.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Early embryos of humans, chickens, and fish look remarkably similar, demonstrating shared evolutionary ancestry. Problems during gastrulation can lead to major birth defects.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 18</div>
+        <div class="question-item">
+          <div class="q-text">1. What is the name of the hollow ball of cells formed after cleavage?</div>
+          <div class="options" data-q="18_1">
+            <label class="option"><input type="radio" name="q18_1" value="A"> A) Gastrula</label>
+            <label class="option"><input type="radio" name="q18_1" value="B"> B) Blastula</label>
+            <label class="option"><input type="radio" name="q18_1" value="C"> C) Morula</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. During which stage do the three primary germ layers form?</div>
+          <div class="options" data-q="18_2">
+            <label class="option"><input type="radio" name="q18_2" value="A"> A) Cleavage</label>
+            <label class="option"><input type="radio" name="q18_2" value="B"> B) Blastula formation</label>
+            <label class="option"><input type="radio" name="q18_2" value="C"> C) Gastrulation</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="18">check my answers</button>
+        <div class="feedback" id="fb18"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 19 (custom image) ========== -->
+    <section class="slide" id="slide19" data-slide="19">
+      <div class="slide-header"><span class="slide-number">19</span><h2 class="slide-title">The Three Germ Layers</h2></div>
+      <div class="image-row"><img src="https://stemcellthailand.org/wp-content/uploads/2014/10/3-germ-layers-Gastrulation.jpg" alt="Three germ layers gastrulation" onerror="this.src='https://via.placeholder.com/600x240?text=Ectoderm+Mesoderm+Endoderm'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Germ Layers:</strong> The three primary layers (ectoderm, mesoderm, endoderm) formed during gastrulation that give rise to all tissues and organs.</p>
+        <p><strong>Organogenesis:</strong> The process by which germ layers develop into organs.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Ectoderm (Outer Shell & Wiring):</strong> Builds skin, hair, nails, nervous system.</p>
+        <p><strong>Mesoderm (Support & Plumbing):</strong> Builds muscles, skeleton, circulatory, reproductive/excretory systems.</p>
+        <p><strong>Endoderm (Inner Lining):</strong> Builds lining of digestive tract, lungs, liver, pancreas.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Cancers are classified by germ layer origin (carcinomas from ectoderm/endoderm, sarcomas from mesoderm). Regenerative medicine guides stem cells to become specific germ layers for repair.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 19</div>
+        <div class="question-item">
+          <div class="q-text">1. Which germ layer gives rise to the nervous system and skin?</div>
+          <div class="options" data-q="19_1">
+            <label class="option"><input type="radio" name="q19_1" value="A"> A) Ectoderm</label>
+            <label class="option"><input type="radio" name="q19_1" value="B"> B) Mesoderm</label>
+            <label class="option"><input type="radio" name="q19_1" value="C"> C) Endoderm</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. The muscles, skeleton, and circulatory system develop from which layer?</div>
+          <div class="options" data-q="19_2">
+            <label class="option"><input type="radio" name="q19_2" value="A"> A) Ectoderm</label>
+            <label class="option"><input type="radio" name="q19_2" value="B"> B) Mesoderm</label>
+            <label class="option"><input type="radio" name="q19_2" value="C"> C) Endoderm</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="19">check my answers</button>
+        <div class="feedback" id="fb19"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 20 (custom image) ========== -->
+    <section class="slide" id="slide20" data-slide="20">
+      <div class="slide-header"><span class="slide-number">20</span><h2 class="slide-title">Human Development Stages</h2></div>
+      <div class="image-row"><img src="https://embryology.med.unsw.edu.au/embryology/images/e/e5/Human_Carnegie_stage_1-23.jpg" alt="Human embryo Carnegie stages" onerror="this.src='https://via.placeholder.com/600x240?text=Embryonic+Stages'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p><strong>Embryonic Stage:</strong> From fertilization to end of eighth week; major organs and body systems form (organogenesis).</p>
+        <p><strong>Fetal Stage:</strong> From ninth week to birth; rapid growth, weight gain, and maturation of organs.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Embryonic Stage (Construction Phase):</strong> Foundation laid, walls built, basic systems installed. By end, embryo has beginnings of all major organs.</p>
+        <p><strong>Fetal Stage (Growth & Finishing Phase):</strong> Structure grows and perfects; organs mature.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Critical for prenatal care: embryonic stage is most vulnerable to birth defects (avoid alcohol, drugs). Fetal stage requires good nutrition for growth and brain development.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 20</div>
+        <div class="question-item">
+          <div class="q-text">1. During which stage do the major organs and body systems form?</div>
+          <div class="options" data-q="20_1">
+            <label class="option"><input type="radio" name="q20_1" value="A"> A) Embryonic stage</label>
+            <label class="option"><input type="radio" name="q20_1" value="B"> B) Fetal stage</label>
+            <label class="option"><input type="radio" name="q20_1" value="C"> C) Both stages equally</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. Why is the first trimester considered the most vulnerable period for birth defects?</div>
+          <div class="options" data-q="20_2">
+            <label class="option"><input type="radio" name="q20_2" value="A"> A) Because the fetus is growing rapidly in size.</label>
+            <label class="option"><input type="radio" name="q20_2" value="B"> B) Because organogenesis (formation of organs) occurs during this time.</label>
+            <label class="option"><input type="radio" name="q20_2" value="C"> C) Because the placenta is not yet functional.</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="20">check my answers</button>
+        <div class="feedback" id="fb20"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 21-23 (keep previous images) ========== -->
+    <!-- ========== SLIDE 21 ========== -->
+    <section class="slide" id="slide21" data-slide="21">
+      <div class="slide-header"><span class="slide-number">21</span><h2 class="slide-title">Why This Matters: Applications</h2></div>
+      <div class="image-row"><img src="https://source.unsplash.com/featured/600x240?grafting,ivf,panda" alt="applications" onerror="this.src='https://via.placeholder.com/600x240?text=Agriculture+Medicine+Conservation'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p>Connects theoretical knowledge of reproduction and development to practical, real-world significance.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Agriculture & Horticulture:</strong> Asexual reproduction (grafting, cuttings) creates clones of desired fruit trees.</p>
+        <p><strong>Biodiversity & Evolution:</strong> Sexual reproduction creates genetic diversity, enabling adaptation and survival.</p>
+        <p><strong>Medicine:</strong> Understanding germ layers aids regenerative medicine (e.g., repairing heart muscle with stem cells).</p>
+        <p><strong>Conservation:</strong> Tracking reproductive cycles helps time artificial insemination in endangered species (e.g., pandas).</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Seedless watermelons result from manipulating plant reproduction. IVF clinics rely on understanding hormonal cycles and early embryonic development.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 21</div>
+        <div class="question-item">
+          <div class="q-text">1. Why do farmers use grafting instead of planting seeds for fruit trees?</div>
+          <div class="options" data-q="21_1">
+            <label class="option"><input type="radio" name="q21_1" value="A"> A) To create genetic diversity</label>
+            <label class="option"><input type="radio" name="q21_1" value="B"> B) To produce identical clones with desired traits</label>
+            <label class="option"><input type="radio" name="q21_1" value="C"> C) To save time and money</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. How does understanding reproductive cycles help in conservation?</div>
+          <div class="options" data-q="21_2">
+            <label class="option"><input type="radio" name="q21_2" value="A"> A) It allows scientists to clone endangered species.</label>
+            <label class="option"><input type="radio" name="q21_2" value="B"> B) It helps in timing artificial insemination for maximum success.</label>
+            <label class="option"><input type="radio" name="q21_2" value="C"> C) It enables the creation of hybrids.</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="21">check my answers</button>
+        <div class="feedback" id="fb21"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 22 ========== -->
+    <section class="slide" id="slide22" data-slide="22">
+      <div class="slide-header"><span class="slide-number">22</span><h2 class="slide-title">Module Assessment: Key Concepts Review</h2></div>
+      <div class="image-row"><img src="https://source.unsplash.com/featured/600x240?review,biology" alt="review" onerror="this.src='https://via.placeholder.com/600x240?text=Key+Concepts'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p>A quick recap of essential terms and processes from reproduction and development in plants and animals.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Asexual vs. Sexual Reproduction:</strong> Asexual produces clones (e.g., potato eyes, budding); sexual produces genetic diversity (e.g., fertilization, mating).</p>
+        <p><strong>Plant Reproduction:</strong> Vegetative propagation, apomixis, alternation of generations, double fertilization.</p>
+        <p><strong>Animal Reproduction:</strong> Budding, fission, parthenogenesis, hermaphroditism, hormonal regulation.</p>
+        <p><strong>Development:</strong> From zygote to gastrula, germ layers, embryonic and fetal stages.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Understanding these concepts is essential for agriculture, medicine, and conservation.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 22</div>
+        <div class="question-item">
+          <div class="q-text">1. Which process in angiosperms results in the formation of both zygote and endosperm?</div>
+          <div class="options" data-q="22_1">
+            <label class="option"><input type="radio" name="q22_1" value="A"> A) Pollination</label>
+            <label class="option"><input type="radio" name="q22_1" value="B"> B) Double fertilization</label>
+            <label class="option"><input type="radio" name="q22_1" value="C"> C) Alternation of generations</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. In animals, the three germ layers are formed during which stage?</div>
+          <div class="options" data-q="22_2">
+            <label class="option"><input type="radio" name="q22_2" value="A"> A) Cleavage</label>
+            <label class="option"><input type="radio" name="q22_2" value="B"> B) Blastula</label>
+            <label class="option"><input type="radio" name="q22_2" value="C"> C) Gastrulation</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="22">check my answers</button>
+        <div class="feedback" id="fb22"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 23 ========== -->
+    <section class="slide" id="slide23" data-slide="23">
+      <div class="slide-header"><span class="slide-number">23</span><h2 class="slide-title">Next Topic: Plant and Animal Nutrition (Module 2)</h2></div>
+      <div class="image-row"><img src="https://source.unsplash.com/featured/600x240?nutrition,food" alt="nutrition" onerror="this.src='https://via.placeholder.com/600x240?text=Plant+and+Animal+Nutrition'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-book-open"></i> Definition</h3>
+        <p>A preview of Module 2, exploring how plants and animals obtain and process nutrients.</p>
+        <h3><i class="fas fa-lightbulb"></i> Simplified Concept Explanation with Example</h3>
+        <p><strong>Plant Nutrition:</strong> Essential macronutrients/micronutrients; adaptations like mycorrhizae, root nodules, carnivory.</p>
+        <p><strong>Animal Nutrition:</strong> Feeding mechanisms (filter feeders, substrate feeders), digestive compartments (gastrovascular cavity, complete digestive system), human digestive pathway.</p>
+        <p><strong>Key Concepts:</strong> Ingestion, digestion, absorption, elimination; accessory organs; nutrient absorption in small intestine.</p>
+        <h3><i class="fas fa-seedling"></i> Real-Life Example/Application</h3>
+        <p>Understanding plant nutrition improves crop yield; knowledge of animal digestion aids in treating disorders and designing healthy diets.</p>
+      </div>
+      <div class="review-box">
+        <div class="review-title"><i class="fas fa-question-circle"></i> Quick review – slide 23</div>
+        <div class="question-item">
+          <div class="q-text">1. Which plant adaptation involves a symbiotic relationship with fungi to enhance nutrient absorption?</div>
+          <div class="options" data-q="23_1">
+            <label class="option"><input type="radio" name="q23_1" value="A"> A) Root nodules</label>
+            <label class="option"><input type="radio" name="q23_1" value="B"> B) Mycorrhizae</label>
+            <label class="option"><input type="radio" name="q23_1" value="C"> C) Carnivory</label>
+          </div>
+        </div>
+        <div class="question-item">
+          <div class="q-text">2. In animals, the process of breaking down food into absorbable molecules is called:</div>
+          <div class="options" data-q="23_2">
+            <label class="option"><input type="radio" name="q23_2" value="A"> A) Ingestion</label>
+            <label class="option"><input type="radio" name="q23_2" value="B"> B) Digestion</label>
+            <label class="option"><input type="radio" name="q23_2" value="C"> C) Elimination</label>
+          </div>
+        </div>
+        <button class="check-btn" data-slide="23">check my answers</button>
+        <div class="feedback" id="fb23"></div>
+      </div>
+    </section>
+
+    <!-- ========== SLIDE 24 ========== -->
+    <section class="slide" id="slide24" data-slide="24">
+      <div class="slide-header"><span class="slide-number">24</span><h2 class="slide-title">Module 1 Complete</h2></div>
+      <div class="image-row"><img src="https://source.unsplash.com/featured/600x240?study,done" alt="study complete" onerror="this.src='https://via.placeholder.com/600x240?text=Great+Work!'"></div>
+      <div class="content-block">
+        <h3><i class="fas fa-check-circle"></i> Congratulations!</h3>
+        <p>You have completed all slides for Module 1: Reproduction and Development in Plants and Animals.</p>
+        <p>Review any slides as needed and prepare for the next module.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- script.js (same as before) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const answers = {
+        3: ['B', 'B'],
+        4: ['B', 'A'],
+        5: ['B', 'B'],
+        6: ['A', 'B'],
+        7: ['B', 'B'],
+        8: ['B', 'B'],
+        9: ['A', 'B'],
+        10: ['B', 'B'],
+        11: ['C', 'B'],
+        12: ['A', 'B'],
+        13: ['C', 'A'],
+        14: ['B', 'B'],
+        15: ['B', 'B'],
+        16: ['B', 'B'],
+        17: ['C', 'B'],
+        18: ['B', 'C'],
+        19: ['A', 'B'],
+        20: ['A', 'B'],
+        21: ['B', 'B'],
+        22: ['B', 'C'],
+        23: ['B', 'B']
+      };
+
+      document.querySelectorAll('.check-btn').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+          const slideId = this.getAttribute('data-slide');
+          const fbDiv = document.getElementById('fb' + slideId);
+          if (!fbDiv) return;
+
+          const q1Radios = document.querySelectorAll(`input[name="q${slideId}_1"]`);
+          const q2Radios = document.querySelectorAll(`input[name="q${slideId}_2"]`);
+
+          let selected1 = null, selected2 = null;
+          for (let r of q1Radios) if (r.checked) selected1 = r.value;
+          for (let r of q2Radios) if (r.checked) selected2 = r.value;
+
+          const correct1 = answers[slideId][0];
+          const correct2 = answers[slideId][1];
+
+          let correctCount = 0;
+          if (selected1 === correct1) correctCount++;
+          if (selected2 === correct2) correctCount++;
+
+          if (correctCount === 2) {
+            fbDiv.textContent = '✅ Perfect! Both answers are correct.';
+            fbDiv.className = 'feedback correct';
+          } else if (correctCount === 1) {
+            fbDiv.textContent = '⚠️ One correct, one incorrect. Recheck the slide.';
+            fbDiv.className = 'feedback wrong';
+          } else if (correctCount === 0 && (selected1 || selected2)) {
+            fbDiv.textContent = '❌ Both answers are incorrect. Review the material.';
+            fbDiv.className = 'feedback wrong';
+          } else {
+            fbDiv.textContent = '👉 Please select an answer for both questions.';
+            fbDiv.className = 'feedback';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
