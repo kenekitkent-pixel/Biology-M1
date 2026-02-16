@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Biology 2 · Module 1 · Slides 3–24 (dark mode · custom images)</title>
+  <title>Biology 2 · Module 1 · Slides 3–24 (dark mode · per‑question feedback)</title>
   <!-- Font Awesome for icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
@@ -16,7 +16,7 @@
 
     body {
       font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
-      background: darkslategray;        /* #2F4F4F */
+      background: darkslategray;
       padding: 2rem 1rem;
       display: flex;
       flex-direction: column;
@@ -29,7 +29,7 @@
     }
 
     .slide {
-      background: #1f3a3a;           /* dark slate with a hint of green */
+      background: #1f3a3a;
       border-radius: 2rem;
       box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.7);
       padding: 2rem 2rem 1.8rem;
@@ -147,12 +147,18 @@
       border-radius: 40px;
       margin-bottom: 1.2rem;
       box-shadow: inset 0 1px 4px #2b5f5f;
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
     }
 
     .q-text {
       font-weight: 600;
       color: #caffff;
       margin-bottom: 0.7rem;
+      width: 100%;
       font-size: 1.1rem;
     }
 
@@ -161,6 +167,7 @@
       flex-wrap: wrap;
       gap: 2rem;
       align-items: center;
+      flex: 1;
     }
 
     .option {
@@ -189,6 +196,14 @@
       cursor: pointer;
     }
 
+    .question-feedback {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-left: 1.5rem;
+      min-width: 2rem;
+      text-align: center;
+    }
+
     .check-btn {
       background: #1f5f7f;
       border: none;
@@ -197,7 +212,7 @@
       font-size: 1.1rem;
       padding: 0.8rem 2.5rem;
       border-radius: 40px;
-      margin-top: 0.5rem;
+      margin-top: 1rem;
       cursor: pointer;
       box-shadow: 0 6px 0 #0f3a4f;
       transition: 0.07s;
@@ -216,16 +231,7 @@
       border-radius: 50px;
       background: #1f4f4f;
       color: #cfffff;
-    }
-
-    .correct {
-      background: #1b5f3f;
-      border-left: 6px solid #6fef8f;
-    }
-
-    .wrong {
-      background: #6f3f3f;
-      border-left: 6px solid #ef6f6f;
+      border-left: 6px solid #5f9f9f;
     }
 
     hr {
@@ -240,12 +246,13 @@
     @media (max-width: 650px) {
       .slide-title { font-size: 1.5rem; }
       .options { flex-direction: column; align-items: flex-start; gap: 0.8rem; }
+      .question-feedback { margin-left: 0; margin-top: 0.5rem; width: 100%; text-align: right; }
     }
   </style>
 </head>
 <body>
   <div class="presentation">
-    <!-- ========== SLIDE 3 (custom image) ========== -->
+    <!-- ========== SLIDE 3 ========== -->
     <section class="slide" id="slide3" data-slide="3">
       <div class="slide-header"><span class="slide-number">3</span><h2 class="slide-title">Introduction: Two Parents? Not Always!</h2></div>
       <div class="image-row"><img src="https://eschooltoday.com/learn/wp-content/uploads/2021/02/asexual-reproduction-multi-cellular-budding.jpg" alt="Hydra budding asexual reproduction" onerror="this.src='https://via.placeholder.com/600x240?text=Budding+Hydra'"></div>
@@ -272,6 +279,7 @@
             <label class="option"><input type="radio" name="q3_1" value="B"> B) Reproduction without gamete fusion, requiring one parent</label>
             <label class="option"><input type="radio" name="q3_1" value="C"> C) Reproduction that always produces seeds</label>
           </div>
+          <span class="question-feedback" id="fb3_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Which is an example of vegetative propagation?</div>
@@ -280,13 +288,14 @@
             <label class="option"><input type="radio" name="q3_2" value="B"> B) Potato eyes</label>
             <label class="option"><input type="radio" name="q3_2" value="C"> C) Starfish regeneration</label>
           </div>
+          <span class="question-feedback" id="fb3_2"></span>
         </div>
         <button class="check-btn" data-slide="3">check my answers</button>
         <div class="feedback" id="fb3"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 4 (custom image) ========== -->
+    <!-- ========== SLIDE 4 ========== -->
     <section class="slide" id="slide4" data-slide="4">
       <div class="slide-header"><span class="slide-number">4</span><h2 class="slide-title">Quick Review: Mitosis vs. Meiosis</h2></div>
       <div class="image-row"><img src="https://sciencenotes.org/wp-content/uploads/2023/09/Mitosis-vs-Meiosis-1024x683.png" alt="Mitosis vs Meiosis diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Mitosis+vs+Meiosis'"></div>
@@ -310,6 +319,7 @@
             <label class="option"><input type="radio" name="q4_1" value="B"> B) Mitosis</label>
             <label class="option"><input type="radio" name="q4_1" value="C"> C) Both</label>
           </div>
+          <span class="question-feedback" id="fb4_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Meiosis produces:</div>
@@ -318,13 +328,14 @@
             <label class="option"><input type="radio" name="q4_2" value="B"> B) Two diploid cells</label>
             <label class="option"><input type="radio" name="q4_2" value="C"> C) Identical clones</label>
           </div>
+          <span class="question-feedback" id="fb4_2"></span>
         </div>
         <button class="check-btn" data-slide="4">check my answers</button>
         <div class="feedback" id="fb4"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 5 (custom image) ========== -->
+    <!-- ========== SLIDE 5 ========== -->
     <section class="slide" id="slide5" data-slide="5">
       <div class="slide-header"><span class="slide-number">5</span><h2 class="slide-title">Plant Reproduction: Asexual (Vegetative Propagation)</h2></div>
       <div class="image-row"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20230711111133/Types-of-Natural-Vegetative-Propagation.png" alt="Types of vegetative propagation" onerror="this.src='https://via.placeholder.com/600x240?text=Vegetative+Propagation'"></div>
@@ -350,6 +361,7 @@
             <label class="option"><input type="radio" name="q5_1" value="B"> B) Growing new plants from vegetative parts like stems or roots</label>
             <label class="option"><input type="radio" name="q5_1" value="C"> C) Reproduction through seeds</label>
           </div>
+          <span class="question-feedback" id="fb5_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Which plant uses rhizomes for propagation?</div>
@@ -358,13 +370,14 @@
             <label class="option"><input type="radio" name="q5_2" value="B"> B) Ginger</label>
             <label class="option"><input type="radio" name="q5_2" value="C"> C) Onion</label>
           </div>
+          <span class="question-feedback" id="fb5_2"></span>
         </div>
         <button class="check-btn" data-slide="5">check my answers</button>
         <div class="feedback" id="fb5"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 6 (custom image) ========== -->
+    <!-- ========== SLIDE 6 ========== -->
     <section class="slide" id="slide6" data-slide="6">
       <div class="slide-header"><span class="slide-number">6</span><h2 class="slide-title">Plant Reproduction: Asexual (Artificial Propagation & Apomixis)</h2></div>
       <div class="image-row"><img src="https://plantae.org/wp-content/uploads/2018/12/apomixis.jpg" alt="Apomixis diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Apomixis'"></div>
@@ -389,6 +402,7 @@
             <label class="option"><input type="radio" name="q6_1" value="B"> B) a parent plant</label>
             <label class="option"><input type="radio" name="q6_1" value="C"> C) water</label>
           </div>
+          <span class="question-feedback" id="fb6_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Which technique attaches a scion to a rootstock?</div>
@@ -397,13 +411,14 @@
             <label class="option"><input type="radio" name="q6_2" value="B"> B) Grafting</label>
             <label class="option"><input type="radio" name="q6_2" value="C"> C) Layering</label>
           </div>
+          <span class="question-feedback" id="fb6_2"></span>
         </div>
         <button class="check-btn" data-slide="6">check my answers</button>
         <div class="feedback" id="fb6"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 7 (custom image) ========== -->
+    <!-- ========== SLIDE 7 ========== -->
     <section class="slide" id="slide7" data-slide="7">
       <div class="slide-header"><span class="slide-number">7</span><h2 class="slide-title">Plant Reproduction: Sexual (Gymnosperms)</h2></div>
       <div class="image-row"><img src="https://sciencenotes.org/wp-content/uploads/2024/10/Gymnosperms-Definition-and-Examples.png" alt="Gymnosperms examples" onerror="this.src='https://via.placeholder.com/600x240?text=Gymnosperms'"></div>
@@ -427,6 +442,7 @@
             <label class="option"><input type="radio" name="q7_1" value="B"> B) naked, on cones</label>
             <label class="option"><input type="radio" name="q7_1" value="C"> C) inside flowers</label>
           </div>
+          <span class="question-feedback" id="fb7_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Which is a gymnosperm?</div>
@@ -435,13 +451,14 @@
             <label class="option"><input type="radio" name="q7_2" value="B"> B) Pine tree</label>
             <label class="option"><input type="radio" name="q7_2" value="C"> C) Rose bush</label>
           </div>
+          <span class="question-feedback" id="fb7_2"></span>
         </div>
         <button class="check-btn" data-slide="7">check my answers</button>
         <div class="feedback" id="fb7"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 8 (custom image) ========== -->
+    <!-- ========== SLIDE 8 ========== -->
     <section class="slide" id="slide8" data-slide="8">
       <div class="slide-header"><span class="slide-number">8</span><h2 class="slide-title">Plant Reproduction: Sexual (Angiosperms)</h2></div>
       <div class="image-row"><img src="https://sciencenotes.org/wp-content/uploads/2025/02/Angiosperms-or-Flowering-Plants.png" alt="Angiosperms flower parts" onerror="this.src='https://via.placeholder.com/600x240?text=Angiosperms'"></div>
@@ -468,6 +485,7 @@
             <label class="option"><input type="radio" name="q8_1" value="B"> B) Pistil</label>
             <label class="option"><input type="radio" name="q8_1" value="C"> C) Anther</label>
           </div>
+          <span class="question-feedback" id="fb8_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Pollination is the transfer of pollen to the:</div>
@@ -476,13 +494,14 @@
             <label class="option"><input type="radio" name="q8_2" value="B"> B) Stigma</label>
             <label class="option"><input type="radio" name="q8_2" value="C"> C) Filament</label>
           </div>
+          <span class="question-feedback" id="fb8_2"></span>
         </div>
         <button class="check-btn" data-slide="8">check my answers</button>
         <div class="feedback" id="fb8"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 9 (custom image) ========== -->
+    <!-- ========== SLIDE 9 ========== -->
     <section class="slide" id="slide9" data-slide="9">
       <div class="slide-header"><span class="slide-number">9</span><h2 class="slide-title">Double Fertilization in Angiosperms</h2></div>
       <div class="image-row"><img src="https://s3-us-west-2.amazonaws.com/courses-images/wp-content/uploads/sites/1223/2017/01/31233519/Figure_32_02_07-1024x523.jpg" alt="Double fertilization diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Double+Fertilization'"></div>
@@ -505,6 +524,7 @@
             <label class="option"><input type="radio" name="q9_1" value="B"> B) fruit</label>
             <label class="option"><input type="radio" name="q9_1" value="C"> C) seed coat</label>
           </div>
+          <span class="question-feedback" id="fb9_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. The endosperm is (typically) what ploidy?</div>
@@ -513,13 +533,14 @@
             <label class="option"><input type="radio" name="q9_2" value="B"> B) triploid (3n)</label>
             <label class="option"><input type="radio" name="q9_2" value="C"> C) diploid (2n)</label>
           </div>
+          <span class="question-feedback" id="fb9_2"></span>
         </div>
         <button class="check-btn" data-slide="9">check my answers</button>
         <div class="feedback" id="fb9"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 10 (custom image) ========== -->
+    <!-- ========== SLIDE 10 ========== -->
     <section class="slide" id="slide10" data-slide="10">
       <div class="slide-header"><span class="slide-number">10</span><h2 class="slide-title">Plant Development: Alternation of Generations</h2></div>
       <div class="image-row"><img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Alternation_of_generations_simpler.svg" alt="Alternation of generations diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Alternation+of+Generations'"></div>
@@ -542,6 +563,7 @@
             <label class="option"><input type="radio" name="q10_1" value="B"> B) gametophyte</label>
             <label class="option"><input type="radio" name="q10_1" value="C"> C) spore</label>
           </div>
+          <span class="question-feedback" id="fb10_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Which generation produces spores via meiosis?</div>
@@ -550,13 +572,14 @@
             <label class="option"><input type="radio" name="q10_2" value="B"> B) sporophyte</label>
             <label class="option"><input type="radio" name="q10_2" value="C"> C) both</label>
           </div>
+          <span class="question-feedback" id="fb10_2"></span>
         </div>
         <button class="check-btn" data-slide="10">check my answers</button>
         <div class="feedback" id="fb10"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 11 (custom image) ========== -->
+    <!-- ========== SLIDE 11 ========== -->
     <section class="slide" id="slide11" data-slide="11">
       <div class="slide-header"><span class="slide-number">11</span><h2 class="slide-title">Animal Reproduction: Asexual Modes</h2></div>
       <div class="image-row"><img src="https://library.88guru.com/wp-content/uploads/2023/01/Shutterstock_2137493689-1024x638.webp" alt="Asexual reproduction animals" onerror="this.src='https://via.placeholder.com/600x240?text=Asexual+Animal+Reproduction'"></div>
@@ -586,6 +609,7 @@
             <label class="option"><input type="radio" name="q11_1" value="B"> B) Fragmentation</label>
             <label class="option"><input type="radio" name="q11_1" value="C"> C) Parthenogenesis</label>
           </div>
+          <span class="question-feedback" id="fb11_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Hydra reproduces by:</div>
@@ -594,13 +618,14 @@
             <label class="option"><input type="radio" name="q11_2" value="B"> B) budding</label>
             <label class="option"><input type="radio" name="q11_2" value="C"> C) parthenogenesis</label>
           </div>
+          <span class="question-feedback" id="fb11_2"></span>
         </div>
         <button class="check-btn" data-slide="11">check my answers</button>
         <div class="feedback" id="fb11"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 12 (custom image) ========== -->
+    <!-- ========== SLIDE 12 ========== -->
     <section class="slide" id="slide12" data-slide="12">
       <div class="slide-header"><span class="slide-number">12</span><h2 class="slide-title">Animal Reproduction: Sexual Strategies (Hermaphroditism & Sex Reversal)</h2></div>
       <div class="image-row"><img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-021-02063-y/MediaObjects/41598_2021_2063_Fig1_HTML.png?as=webp" alt="Hermaphroditism diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Hermaphroditism'"></div>
@@ -624,6 +649,7 @@
             <label class="option"><input type="radio" name="q12_1" value="B"> B) sex reversal</label>
             <label class="option"><input type="radio" name="q12_1" value="C"> C) dioecious</label>
           </div>
+          <span class="question-feedback" id="fb12_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Clownfish exhibit:</div>
@@ -632,13 +658,14 @@
             <label class="option"><input type="radio" name="q12_2" value="B"> B) sex reversal</label>
             <label class="option"><input type="radio" name="q12_2" value="C"> C) parthenogenesis</label>
           </div>
+          <span class="question-feedback" id="fb12_2"></span>
         </div>
         <button class="check-btn" data-slide="12">check my answers</button>
         <div class="feedback" id="fb12"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 13 (custom image) ========== -->
+    <!-- ========== SLIDE 13 ========== -->
     <section class="slide" id="slide13" data-slide="13">
       <div class="slide-header"><span class="slide-number">13</span><h2 class="slide-title">Hormonal Regulation (Human Female)</h2></div>
       <div class="image-row"><img src="https://www.open.edu/openlearncreate/pluginfile.php/4413/mod_oucontent/oucontent/12/none/none/fig4.small.jpg" alt="Female hormonal cycle" onerror="this.src='https://via.placeholder.com/600x240?text=Female+Hormones'"></div>
@@ -662,6 +689,7 @@
             <label class="option"><input type="radio" name="q13_1" value="B"> B) LH</label>
             <label class="option"><input type="radio" name="q13_1" value="C"> C) GnRH</label>
           </div>
+          <span class="question-feedback" id="fb13_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. The release of the egg is called:</div>
@@ -670,13 +698,14 @@
             <label class="option"><input type="radio" name="q13_2" value="B"> B) menstruation</label>
             <label class="option"><input type="radio" name="q13_2" value="C"> C) luteal phase</label>
           </div>
+          <span class="question-feedback" id="fb13_2"></span>
         </div>
         <button class="check-btn" data-slide="13">check my answers</button>
         <div class="feedback" id="fb13"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 14 (custom image) ========== -->
+    <!-- ========== SLIDE 14 ========== -->
     <section class="slide" id="slide14" data-slide="14">
       <div class="slide-header"><span class="slide-number">14</span><h2 class="slide-title">Hormonal Regulation (Human Male)</h2></div>
       <div class="image-row"><img src="https://iastate.pressbooks.pub/app/uploads/sites/43/2023/02/Slide1-e1701380214733.png" alt="Male hormonal regulation" onerror="this.src='https://via.placeholder.com/600x240?text=Male+Hormones'"></div>
@@ -704,6 +733,7 @@
             <label class="option"><input type="radio" name="q14_1" value="B"> B) LH</label>
             <label class="option"><input type="radio" name="q14_1" value="C"> C) GnRH</label>
           </div>
+          <span class="question-feedback" id="fb14_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. What is the role of inhibin in the male hormonal cycle?</div>
@@ -712,13 +742,14 @@
             <label class="option"><input type="radio" name="q14_2" value="B"> B) It inhibits FSH secretion from the pituitary.</label>
             <label class="option"><input type="radio" name="q14_2" value="C"> C) It increases testosterone production.</label>
           </div>
+          <span class="question-feedback" id="fb14_2"></span>
         </div>
         <button class="check-btn" data-slide="14">check my answers</button>
         <div class="feedback" id="fb14"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 15 (no custom image, keep unsplash) ========== -->
+    <!-- ========== SLIDE 15 ========== -->
     <section class="slide" id="slide15" data-slide="15">
       <div class="slide-header"><span class="slide-number">15</span><h2 class="slide-title">Accessory Glands in Male Reproduction</h2></div>
       <div class="image-row"><img src="https://source.unsplash.com/featured/600x240?prostate,seminal" alt="male accessory glands" onerror="this.src='https://via.placeholder.com/600x240?text=Accessory+Glands'"></div>
@@ -744,6 +775,7 @@
             <label class="option"><input type="radio" name="q15_1" value="B"> B) Seminal vesicles</label>
             <label class="option"><input type="radio" name="q15_1" value="C"> C) Bulbourethral gland</label>
           </div>
+          <span class="question-feedback" id="fb15_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. What is the main function of the prostate gland's secretion?</div>
@@ -752,13 +784,14 @@
             <label class="option"><input type="radio" name="q15_2" value="B"> B) To neutralize the acidity of the female reproductive tract</label>
             <label class="option"><input type="radio" name="q15_2" value="C"> C) To lubricate the urethra</label>
           </div>
+          <span class="question-feedback" id="fb15_2"></span>
         </div>
         <button class="check-btn" data-slide="15">check my answers</button>
         <div class="feedback" id="fb15"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 16 (custom image) ========== -->
+    <!-- ========== SLIDE 16 ========== -->
     <section class="slide" id="slide16" data-slide="16">
       <div class="slide-header"><span class="slide-number">16</span><h2 class="slide-title">Fertilization: External vs. Internal</h2></div>
       <div class="image-row"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTe4nIembZsTVUWhP5b0gkf7d7LBQOKMqtoCZhSOpGQn5eYYshOfKi8zTXmDAYuY8_HJ0I47Bgq6MIZv9zCRyeQI-0XAXEvnrvfC3gof6qoDOsHqnOcs_5x3fOAhbncPfcapfqAbmtYls/s640/External+Fertilization+vs+Internal+Fertilization.png" alt="External vs internal fertilization" onerror="this.src='https://via.placeholder.com/600x240?text=Fertilization'"></div>
@@ -783,6 +816,7 @@
             <label class="option"><input type="radio" name="q16_1" value="B"> B) External fertilization</label>
             <label class="option"><input type="radio" name="q16_1" value="C"> C) Both are equally common</label>
           </div>
+          <span class="question-feedback" id="fb16_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Why is internal fertilization advantageous on land?</div>
@@ -791,13 +825,14 @@
             <label class="option"><input type="radio" name="q16_2" value="B"> B) It protects gametes from desiccation.</label>
             <label class="option"><input type="radio" name="q16_2" value="C"> C) It requires less energy.</label>
           </div>
+          <span class="question-feedback" id="fb16_2"></span>
         </div>
         <button class="check-btn" data-slide="16">check my answers</button>
         <div class="feedback" id="fb16"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 17 (custom image) ========== -->
+    <!-- ========== SLIDE 17 ========== -->
     <section class="slide" id="slide17" data-slide="17">
       <div class="slide-header"><span class="slide-number">17</span><h2 class="slide-title">Modes of Development in Animals</h2></div>
       <div class="image-row"><img src="https://cdn.educba.com/academy/wp-content/uploads/2021/09/Methods-of-Development.jpg" alt="Methods of development (software diagram)" onerror="this.src='https://via.placeholder.com/600x240?text=Oviparity+Ovoviviparity+Viviparity'"></div>
@@ -824,6 +859,7 @@
             <label class="option"><input type="radio" name="q17_1" value="B"> B) Ovoviviparity</label>
             <label class="option"><input type="radio" name="q17_1" value="C"> C) Viviparity</label>
           </div>
+          <span class="question-feedback" id="fb17_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Which mode is characterized by eggs that hatch inside the mother's body, but embryos rely on yolk?</div>
@@ -832,13 +868,14 @@
             <label class="option"><input type="radio" name="q17_2" value="B"> B) Ovoviviparity</label>
             <label class="option"><input type="radio" name="q17_2" value="C"> C) Viviparity</label>
           </div>
+          <span class="question-feedback" id="fb17_2"></span>
         </div>
         <button class="check-btn" data-slide="17">check my answers</button>
         <div class="feedback" id="fb17"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 18 (custom image) ========== -->
+    <!-- ========== SLIDE 18 ========== -->
     <section class="slide" id="slide18" data-slide="18">
       <div class="slide-header"><span class="slide-number">18</span><h2 class="slide-title">Animal Development: Early Embryonic Stages</h2></div>
       <div class="image-row"><img src="https://kidskonnect.com/wp-content/uploads/2023/06/Ovoviviparous-Worksheets.jpg" alt="Ovoviviparous worksheet diagram" onerror="this.src='https://via.placeholder.com/600x240?text=Cleavage+Blastula+Gastrula'"></div>
@@ -863,6 +900,7 @@
             <label class="option"><input type="radio" name="q18_1" value="B"> B) Blastula</label>
             <label class="option"><input type="radio" name="q18_1" value="C"> C) Morula</label>
           </div>
+          <span class="question-feedback" id="fb18_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. During which stage do the three primary germ layers form?</div>
@@ -871,13 +909,14 @@
             <label class="option"><input type="radio" name="q18_2" value="B"> B) Blastula formation</label>
             <label class="option"><input type="radio" name="q18_2" value="C"> C) Gastrulation</label>
           </div>
+          <span class="question-feedback" id="fb18_2"></span>
         </div>
         <button class="check-btn" data-slide="18">check my answers</button>
         <div class="feedback" id="fb18"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 19 (custom image) ========== -->
+    <!-- ========== SLIDE 19 ========== -->
     <section class="slide" id="slide19" data-slide="19">
       <div class="slide-header"><span class="slide-number">19</span><h2 class="slide-title">The Three Germ Layers</h2></div>
       <div class="image-row"><img src="https://stemcellthailand.org/wp-content/uploads/2014/10/3-germ-layers-Gastrulation.jpg" alt="Three germ layers gastrulation" onerror="this.src='https://via.placeholder.com/600x240?text=Ectoderm+Mesoderm+Endoderm'"></div>
@@ -901,6 +940,7 @@
             <label class="option"><input type="radio" name="q19_1" value="B"> B) Mesoderm</label>
             <label class="option"><input type="radio" name="q19_1" value="C"> C) Endoderm</label>
           </div>
+          <span class="question-feedback" id="fb19_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. The muscles, skeleton, and circulatory system develop from which layer?</div>
@@ -909,13 +949,14 @@
             <label class="option"><input type="radio" name="q19_2" value="B"> B) Mesoderm</label>
             <label class="option"><input type="radio" name="q19_2" value="C"> C) Endoderm</label>
           </div>
+          <span class="question-feedback" id="fb19_2"></span>
         </div>
         <button class="check-btn" data-slide="19">check my answers</button>
         <div class="feedback" id="fb19"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 20 (custom image) ========== -->
+    <!-- ========== SLIDE 20 ========== -->
     <section class="slide" id="slide20" data-slide="20">
       <div class="slide-header"><span class="slide-number">20</span><h2 class="slide-title">Human Development Stages</h2></div>
       <div class="image-row"><img src="https://embryology.med.unsw.edu.au/embryology/images/e/e5/Human_Carnegie_stage_1-23.jpg" alt="Human embryo Carnegie stages" onerror="this.src='https://via.placeholder.com/600x240?text=Embryonic+Stages'"></div>
@@ -938,6 +979,7 @@
             <label class="option"><input type="radio" name="q20_1" value="B"> B) Fetal stage</label>
             <label class="option"><input type="radio" name="q20_1" value="C"> C) Both stages equally</label>
           </div>
+          <span class="question-feedback" id="fb20_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. Why is the first trimester considered the most vulnerable period for birth defects?</div>
@@ -946,13 +988,13 @@
             <label class="option"><input type="radio" name="q20_2" value="B"> B) Because organogenesis (formation of organs) occurs during this time.</label>
             <label class="option"><input type="radio" name="q20_2" value="C"> C) Because the placenta is not yet functional.</label>
           </div>
+          <span class="question-feedback" id="fb20_2"></span>
         </div>
         <button class="check-btn" data-slide="20">check my answers</button>
         <div class="feedback" id="fb20"></div>
       </div>
     </section>
 
-    <!-- ========== SLIDE 21-23 (keep previous images) ========== -->
     <!-- ========== SLIDE 21 ========== -->
     <section class="slide" id="slide21" data-slide="21">
       <div class="slide-header"><span class="slide-number">21</span><h2 class="slide-title">Why This Matters: Applications</h2></div>
@@ -977,6 +1019,7 @@
             <label class="option"><input type="radio" name="q21_1" value="B"> B) To produce identical clones with desired traits</label>
             <label class="option"><input type="radio" name="q21_1" value="C"> C) To save time and money</label>
           </div>
+          <span class="question-feedback" id="fb21_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. How does understanding reproductive cycles help in conservation?</div>
@@ -985,6 +1028,7 @@
             <label class="option"><input type="radio" name="q21_2" value="B"> B) It helps in timing artificial insemination for maximum success.</label>
             <label class="option"><input type="radio" name="q21_2" value="C"> C) It enables the creation of hybrids.</label>
           </div>
+          <span class="question-feedback" id="fb21_2"></span>
         </div>
         <button class="check-btn" data-slide="21">check my answers</button>
         <div class="feedback" id="fb21"></div>
@@ -1015,6 +1059,7 @@
             <label class="option"><input type="radio" name="q22_1" value="B"> B) Double fertilization</label>
             <label class="option"><input type="radio" name="q22_1" value="C"> C) Alternation of generations</label>
           </div>
+          <span class="question-feedback" id="fb22_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. In animals, the three germ layers are formed during which stage?</div>
@@ -1023,6 +1068,7 @@
             <label class="option"><input type="radio" name="q22_2" value="B"> B) Blastula</label>
             <label class="option"><input type="radio" name="q22_2" value="C"> C) Gastrulation</label>
           </div>
+          <span class="question-feedback" id="fb22_2"></span>
         </div>
         <button class="check-btn" data-slide="22">check my answers</button>
         <div class="feedback" id="fb22"></div>
@@ -1052,6 +1098,7 @@
             <label class="option"><input type="radio" name="q23_1" value="B"> B) Mycorrhizae</label>
             <label class="option"><input type="radio" name="q23_1" value="C"> C) Carnivory</label>
           </div>
+          <span class="question-feedback" id="fb23_1"></span>
         </div>
         <div class="question-item">
           <div class="q-text">2. In animals, the process of breaking down food into absorbable molecules is called:</div>
@@ -1060,6 +1107,7 @@
             <label class="option"><input type="radio" name="q23_2" value="B"> B) Digestion</label>
             <label class="option"><input type="radio" name="q23_2" value="C"> C) Elimination</label>
           </div>
+          <span class="question-feedback" id="fb23_2"></span>
         </div>
         <button class="check-btn" data-slide="23">check my answers</button>
         <div class="feedback" id="fb23"></div>
@@ -1078,7 +1126,7 @@
     </section>
   </div>
 
-  <!-- script.js (same as before) -->
+  <!-- script.js (per‑question feedback, no generic "one correct" message) -->
   <script>
     document.addEventListener('DOMContentLoaded', function() {
       const answers = {
@@ -1108,35 +1156,39 @@
       document.querySelectorAll('.check-btn').forEach(btn => {
         btn.addEventListener('click', function(e) {
           const slideId = this.getAttribute('data-slide');
+          const slideAnswers = answers[slideId];
+          if (!slideAnswers) return;
+
+          // For each question (two per slide)
+          for (let qIdx = 1; qIdx <= 2; qIdx++) {
+            const radios = document.querySelectorAll(`input[name="q${slideId}_${qIdx}"]`);
+            const feedbackSpan = document.getElementById(`fb${slideId}_${qIdx}`);
+            if (!feedbackSpan) continue;
+
+            // Find selected value
+            let selected = null;
+            for (let r of radios) if (r.checked) selected = r.value;
+
+            const correct = slideAnswers[qIdx - 1];
+
+            if (selected) {
+              if (selected === correct) {
+                feedbackSpan.innerHTML = ' ✓';
+                feedbackSpan.style.color = '#6fef8f';
+              } else {
+                feedbackSpan.innerHTML = ' ✗';
+                feedbackSpan.style.color = '#ef6f6f';
+              }
+            } else {
+              // no selection: show nothing or a neutral symbol? we'll leave empty
+              feedbackSpan.innerHTML = '';
+            }
+          }
+
+          // Optional: clear any overall feedback message (or set a simple one)
           const fbDiv = document.getElementById('fb' + slideId);
-          if (!fbDiv) return;
-
-          const q1Radios = document.querySelectorAll(`input[name="q${slideId}_1"]`);
-          const q2Radios = document.querySelectorAll(`input[name="q${slideId}_2"]`);
-
-          let selected1 = null, selected2 = null;
-          for (let r of q1Radios) if (r.checked) selected1 = r.value;
-          for (let r of q2Radios) if (r.checked) selected2 = r.value;
-
-          const correct1 = answers[slideId][0];
-          const correct2 = answers[slideId][1];
-
-          let correctCount = 0;
-          if (selected1 === correct1) correctCount++;
-          if (selected2 === correct2) correctCount++;
-
-          if (correctCount === 2) {
-            fbDiv.textContent = '✅ Perfect! Both answers are correct.';
-            fbDiv.className = 'feedback correct';
-          } else if (correctCount === 1) {
-            fbDiv.textContent = '⚠️ One correct, one incorrect. Recheck the slide.';
-            fbDiv.className = 'feedback wrong';
-          } else if (correctCount === 0 && (selected1 || selected2)) {
-            fbDiv.textContent = '❌ Both answers are incorrect. Review the material.';
-            fbDiv.className = 'feedback wrong';
-          } else {
-            fbDiv.textContent = '👉 Please select an answer for both questions.';
-            fbDiv.className = 'feedback';
+          if (fbDiv) {
+            fbDiv.innerHTML = ''; // remove any previous message
           }
         });
       });
